@@ -10,9 +10,19 @@
       ansible.builtin.setup:
         gather_subset:
           - '!all'
-          - 'distribution'
+          - distribution
 
   tasks:
     - name: Include role
       ansible.builtin.include_role:
         name: ansible-apps_ufw
+      vars:
+        ufw_rules:
+          - from_ip: 127.0.0.1/8
+            rule: allow
+            comment: Allow localhost
+          - from_ip: 0.0.0.0/0
+            to_port: 22
+            proto: tcp
+            rule: allow
+            comment: ssh
