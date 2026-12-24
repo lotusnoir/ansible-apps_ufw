@@ -31,6 +31,29 @@ The rules are applied before the firewall is enabled. **An SSH rule must be in `
 | OracleLinux | 8, 9, 10 |
 | RedHat | 8, 9, 10 |
 
+## Benchmark
+
+Mean time spent in the role during its CI tests, in a container. The second run has nothing to change.
+
+| Distribution | First run | Second run | Tests |
+|--------------|----------:|-----------:|------:|
+| debian11 | 47.8 s | 25.3 s | 1 |
+| debian12 | 59.9 s | 32.3 s | 1 |
+| debian13 | 30.5 s | 12.9 s | 1 |
+| oraclelinux10 | 289.6 s | 9.3 s | 1 |
+| oraclelinux8 | 56.0 s | 10.9 s | 1 |
+| oraclelinux9 | 69.6 s | 10.6 s | 1 |
+| redhat10 | 42.1 s | 8.8 s | 1 |
+| redhat8 | 39.9 s | 9.0 s | 1 |
+| redhat9 | 31.9 s | 7.8 s | 1 |
+| rocky10 | 57.5 s | 9.4 s | 1 |
+| rocky8 | 45.6 s | 10.0 s | 1 |
+| rocky9 | 47.3 s | 9.1 s | 1 |
+| ubuntu22 | 26.2 s | 6.8 s | 1 |
+| ubuntu24 | 16.4 s | 10.4 s | 1 |
+| ubuntu26 | 55.9 s | 38.3 s | 1 |
+| **Mean** | **61.1 s** | **14.1 s** | 15 |
+
 ## Role variables
 
 See [variables](/defaults/main.yml) for the full list with raw defaults.
